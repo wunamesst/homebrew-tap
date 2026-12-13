@@ -1,6 +1,6 @@
 cask "noterm" do
-  version "0.9.6"
-  sha256 "84b864699938de4534131e7fb8aad700259de9b120cb3f836402f247b1c34608"
+  version "0.9.7"
+  sha256 "4bf1bfca8c491a27363fd6eda5522a25925393afd5bc613ae5ab42a1cbce3463"
 
   url "https://github.com/getnoterm/noterm/releases/download/v#{version}/NoTerm_#{version}_aarch64.dmg"
   name "NoTerm"
