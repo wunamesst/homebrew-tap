@@ -14,7 +14,7 @@ cask "noterm" do
 
   # Only an Apple Silicon build is published
   depends_on arch: :arm64,
-             macos: ">= :ventura"
+             macos: :ventura
 
   app "NoTerm.app"
 end
